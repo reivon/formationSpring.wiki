@@ -1,7 +1,19 @@
 
+## IOC
 
-1. Projet java avec héritage de base (et plusieurs possibilité d'instanciation).
-2. Exemple d'IOC
+* Projet java avec héritage de base (et plusieurs possibilité d'instanciation).
+* Exemple d'IOC
 
-3. Projet web avec servlet de base.
-4. Exemple de MVC
+## MVC
+
+* Projet web avec servlet de base.
+* Exemple de MVC basique Controller / Vue.
+* Exemple d'un appel Ajax en flux JSon.
+* Gestion de fichier de propriété.
+* Upload de fichier via formulaire
+* View Resolver : tiles / velocity
+* Gestion locale dans un projet WEB
+
+## Gestion d'un serveur REST
+
+* Exemple serveur REST
