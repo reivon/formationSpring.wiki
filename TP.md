@@ -13,6 +13,15 @@
 * Upload de fichier via formulaire
 * View Resolver : tiles / velocity
 * Gestion locale dans un projet WEB
+* Gestion de la sécurité : spring security
+
+## Spring batch
+
+* Exemple batch cron
+
+## Spring data
+
+* Rapport avec cours de Philippe ?
 
 ## Gestion d'un serveur REST
 
